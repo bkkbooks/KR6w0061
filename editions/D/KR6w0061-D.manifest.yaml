@@ -1,0 +1,144 @@
+canonical_identifier: bkk:krp/KR6w0061/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0061/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 淨土三部經音義集
+  identifiers:
+    krp: KR6w0061
+    cbeta: D61n9025
+    cbeta_old_id: D61n9025
+    authorityid: CA0008060
+    json_key: D9025
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D61/D61n9025.xml
+    old_id: D61n9025
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0061_000-D.yaml, hash: 'sha256:7eb328dcf23e16935e4274dfcfc45ea389172d7c10d8ff6df984b98d01ca9f48'}
+  - {seq: 1, filename: KR6w0061_001-D.yaml, hash: 'sha256:879e677838638ef412206082833a10afc97bf8164e56ca44419febb8a2f9077d'}
+  - {seq: 2, filename: KR6w0061_002-D.yaml, hash: 'sha256:0e45a96ea686edbbc93800d9755af65f8bd24ac829cf6304df81f90639fc3007'}
+  - {seq: 3, filename: KR6w0061_003-D.yaml, hash: 'sha256:240caa28834e2e420771fc0ced6b20eec7c9d9cacd801b3a6eaab8e081b28a65'}
+  - {seq: 4, filename: KR6w0061_004-D.yaml, hash: 'sha256:e6cd7f4d1967ff23049e31f261a218e0d61a9309eb5166393da91b2b8ff656e9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0061_000-D.markers.yaml, hash: 'sha256:e821030feb12fe50a21865c1494e785d6bb0fec06864667b42ffb22023fd58fc'}
+  - {seq: 1, role: markers, filename: assets/KR6w0061_001-D.markers.yaml, hash: 'sha256:98180fe61bb2d2bbfef9fd38f3fda6faa0b316e485b798a1b3f0ea987f9aaf9b'}
+  - {seq: 2, role: markers, filename: assets/KR6w0061_002-D.markers.yaml, hash: 'sha256:b407d620886445e874bc89dd31cfa2e76e1face07d6be8214e37640239863696'}
+  - {seq: 3, role: markers, filename: assets/KR6w0061_003-D.markers.yaml, hash: 'sha256:a417b07e0ca97f95e0c6972a132677c9f078fb20a620adb6d1a77689ece3470b'}
+  - {seq: 4, role: markers, filename: assets/KR6w0061_004-D.markers.yaml, hash: 'sha256:64c5490875c768890125c5d031e6b9b9bae46a7d4e1f6abe96df408055db3730'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6w0061_D_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 手書題記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0061_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 22657
+  label: 淨土三部經音義集卷第一并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0061_D_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0061_D_001-mulu-2
+    span:
+    - body
+    - 611
+    - 611
+  label: 無量壽經上
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0061_D_002-juan-start
+    span:
+    - body
+    - 0
+    - 21227
+  label: 淨土三部𦀇音義集卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0061_D_002-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 無量壽經卷下
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0061_D_003-juan-start
+    span:
+    - body
+    - 0
+    - 13925
+  label: 淨土三部經音義第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0061_D_003-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 観無量壽經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6w0061_D_004-juan-start
+    span:
+    - body
+    - 0
+    - 9714
+  label: 淨土三部經音義集卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6w0061_D_004-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 阿󳇐陀經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6w0061_D_004-mulu-2
+    span:
+    - body
+    - 9562
+    - 9562
+  label: 後記
+  type: mulu
+  level: 1
+hash: sha256:3945d044e128f33cd21b6e25a288cf57c3b9139a717ac0a098aff3d58961fde8
